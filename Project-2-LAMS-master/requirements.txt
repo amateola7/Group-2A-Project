@@ -13,6 +13,6 @@ pandas
 scipy
 gunicorn
 plotly-geo
-geopandas==0.3.0
+geopandas==1.1.2
 pyshp==1.2.10
 shapely==1.6.3
